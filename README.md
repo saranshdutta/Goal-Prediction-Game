@@ -2,6 +2,8 @@
 
 A desktop **penalty shootout** game written in Python with **PyQt5**. You take the shots; a goalkeeper AI tries to guess where you will aim, and it learns from how you play.
 
+<p align="center"><img src="docs/screenshot.png" width="320" alt="Penalty Shootout game window showing round 4 of 5 and a 2-1 score" /></p>
+
 ## How to play
 
 1. Each match has **5 rounds**.
